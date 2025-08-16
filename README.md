@@ -1,2 +1,2 @@
 # bot-for-insta-that-isnt-illigal-o
-a bot thta 
+just add your accsess token and it will all be good 
